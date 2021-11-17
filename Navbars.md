@@ -19,6 +19,12 @@ These will be moved to a Wiki paged called Colors
 Within the div with the class of `basic-navbar`, to add a link, do the following
 `<a href="#">PAGE NAME</a>`
 
+## Float right
+To have a float right navbar, it's as simple as adding the class `navbar-right` into the div class<br>
+Example:<br>
+`<div class="basic-navbar b-blue navbar-right" id="topNavBar"></div>`<br>
+**Note:** Default navbar will float left.
+
 ### Setting active page
 To set an active page, you must add the class `class="active"` to the navbar
 
