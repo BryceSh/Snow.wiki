@@ -3,4 +3,5 @@ Thank you for using Snow Framework. As you know, we are always working on updati
 
 ## Table of contents
 [Wiki/Navbar](Navbars)
+[Wiki/Navbar](Navbars)
 
