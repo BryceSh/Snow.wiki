@@ -25,7 +25,9 @@ Here are the sizings of them in case you wanted to know:
 .col-11 {width: 91.66%;}
 .col-12 {width: 100%;}
 ```
-<br><br>
+### Example
+See the grid.html example within the templates folder.
+<br>
 ## Page Wrapper
 You can create a responsive page wrapper by simply using this code<br>
 `<div class="page-wrapper"></div>`<br>
