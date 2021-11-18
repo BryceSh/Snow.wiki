@@ -32,4 +32,6 @@ See the grid.html example within the templates folder.
 You can create a responsive page wrapper by simply using this code<br>
 `<div class="page-wrapper"></div>`<br>
 Anything you put inside of this div tag will scale to the website.
+### Example
+All of the template files have `<div class="page-wrapper"></div>` within them
 
