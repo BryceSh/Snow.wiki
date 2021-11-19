@@ -22,6 +22,9 @@ b-blue
 b-purple
 b-pink
 ```
+Paste the color class within the class.<br>
 
-
+## Example
+`<a href="btn btn-med b-blue>This is a blue button with medium size and blue color</a>`<br>
+Also see the buttons.html within the templates folder
 
